@@ -1,0 +1,3 @@
+pip install ziglang
+python -m ziglang cc -target x86-windows-gnu -shared -O2 -s -nostartfiles -Wl,--entry=DllMain@12 -o winmm.dll winmm_autologin.c winmm.def -lcrypt32 -luser32 -lkernel32
+(winmm_stubs.inc and winmm.def are generated from the export list of winmm.dll: one jump stub per export.)
