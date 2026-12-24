@@ -14,7 +14,7 @@ A tiny `winmm.dll` for the Monster Hunter Frontier launcher. Drop it next to `mh
 
 ## Install
 
-1. Download `winmm.dll` from the [Releases](https://github.com/YOUR_NAME/YOUR_REPO/releases) page.
+1. Download `winmm.dll` from the [Releases](https://github.com/WillTheHunter/MHF-Autologin/releases) page.
 2. Copy it into the game folder, next to `mhf.exe`.
 3. Start the game. `mhf_autologin.ini` is created next to the DLL on the first start.
 4. Log in once as usual (or type your name and password into the ini). From the next start, the launcher is filled in automatically.
